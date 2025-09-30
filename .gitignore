@@ -1,0 +1,28 @@
+# Build outputs
+/target/
+/test-output/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Selenium/WebDriver caches (optional)
+.cache/
+selenium-screenshot*/
+
+# Maven Wrapper (opsiyonel, projede yoksa)
+.mvn/
+.mvn/wrapper/
+**/mvnw
+**/mvnw.cmd
